@@ -46,13 +46,9 @@ Ecossistema completo de gestão de finanças pessoais — Web + Mobile.
 - 🗺️ Mapa de gastos geolocalizados com PostGIS
 - **Stack:** TypeScript · Kotlin · PostgreSQL · PostGIS
 
-### 🥗 [NutriLife](https://github.com/Ooliveiradev/NutriLife)
-Aplicação web de nutrição e bem-estar.
-- **Stack:** JavaScript · CSS · HTML
-
-### 💌 [CartaDamor](https://github.com/Ooliveiradev/CartaDamor)
-Projeto front-end criativo.
-- **Stack:** HTML · CSS · JavaScript
+### 📐 QuantIA
+App de contagem de materiais para engenheiros.
+- **Stack:** TypeScript · CSS
 
 ---
 
