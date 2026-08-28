@@ -1,59 +1,70 @@
 <h1 align="center">Olá, eu sou o Danilo Ribeiro 👋</h1>
-<h3 align="center">Desenvolvedor Front-End | Criando experiências web modernas e funcionais</h3>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/danilo-oliveira-127b3126a/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://www.instagram.com/_dan_ooliveira/" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-  </a>
-  <a href="https://x.com/Dann_L_O" target="_blank">
-    <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" />
-  </a>
+  <strong>Full-Stack Developer</strong> · TypeScript · JavaScript · Kotlin · PostgreSQL
 </p>
-
----
-
-### 🚀 Sobre mim
-
-Sou desenvolvedor front-end, apaixonado por tecnologia e design, sempre em busca de aprender e aplicar boas práticas no dia a dia. Tenho foco em construir interfaces modernas, funcionais e bem cuidadas nos detalhes, unindo lógica de programação com sensibilidade visual.
-
-Fora do código, também tenho experiência com edição de vídeos, o que me ajuda a olhar para qualquer projeto com um olhar mais criativo e atento à experiência de quem vai usar ou ver o resultado final.
-
-Atualmente, estou me dedicando a evoluir como desenvolvedor front-end e a expandir meu portfólio com projetos que mostrem na prática o que sei fazer.
-
----
-
-### 🛠️ Tecnologias
-
-<p align="left">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-</p>
-
----
-
-### 📌 Projetos em Destaque
-
-> *(Em breve! Estou organizando meus principais projetos para apresentar aqui com link, descrição e tecnologias usadas em cada um.)*
-
-<!--
-### [Nome do Projeto](link-do-repositorio)
-Breve descrição do que o projeto faz e qual problema resolve.
-`Tecnologias usadas`
--->
-
----
-
-### 📊 Estatísticas do GitHub
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Ooliveiradev&show_icons=true&theme=radical" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ooliveiradev&layout=compact&theme=radical" width="48%" />
+  Desenvolvo aplicações completas — da interface ao banco de dados, do back-end ao mobile.<br/>
+  Apaixonado por integrar IA em produtos reais e criar experiências que fazem a diferença.
 </p>
 
 ---
 
-<p align="center">💡 Aberto a oportunidades e sempre disposto a trocar uma ideia sobre tecnologia, design ou projetos novos!</p>
+## 🛠️ Tech Stack
+
+**Front-end & Back-end**
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+
+**Mobile**
+
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat&logo=kotlin&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=flat&logo=android&logoColor=white)
+
+**Banco de Dados**
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![PostGIS](https://img.shields.io/badge/PostGIS-336791?style=flat&logo=postgresql&logoColor=white)
+
+**Integrações & IA**
+
+![Google Gemini](https://img.shields.io/badge/Gemini_AI-4285F4?style=flat&logo=google&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+
+---
+
+## 🚀 Projetos em Destaque
+
+### 💚 [EcoFinance](https://github.com/Ooliveiradev/EcoFinance)
+Ecossistema completo de gestão de finanças pessoais — Web + Mobile.
+- 🤖 IA (Gemini 2.0 Flash) para categorização inteligente e chat
+- 🏦 Open Finance via Pluggy
+- 🗺️ Mapa de gastos geolocalizados com PostGIS
+- **Stack:** TypeScript · Kotlin · PostgreSQL · PostGIS
+
+### 🥗 [NutriLife](https://github.com/Ooliveiradev/NutriLife)
+Aplicação web de nutrição e bem-estar.
+- **Stack:** JavaScript · CSS · HTML
+
+### 💌 [CartaDamor](https://github.com/Ooliveiradev/CartaDamor)
+Projeto front-end criativo.
+- **Stack:** HTML · CSS · JavaScript
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Ooliveiradev&show_icons=true&theme=dark&hide_border=true" height="150"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ooliveiradev&layout=compact&theme=dark&hide_border=true" height="150"/>
+</p>
+
+---
+
+<p align="center">
+  <i>Aberto a oportunidades e colaborações 🤝</i>
+</p>
