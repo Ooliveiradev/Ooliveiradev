@@ -106,13 +106,13 @@ Portal público de transparência e participação cidadã no processo decenal d
 - 📁 **Acervo Técnico**: Acesso público e download de diagnósticos, cadernos temáticos e minutas de lei.
 - **Stack:** Next.js 16 · React 19 · TypeScript · OpenLayers (GIS) · Tailwind CSS 4 · Cloudflare Workers
 
-### 📐 [QuantIA (Protótipo)](https://github.com/Ooliveiradev/QuantIA-MVP)
+### 📐 QuantIA (Protótipo)
 Plataforma que automatiza o levantamento quantitativo de materiais de construção civil a partir de plantas baixas em PDF.
 - 🤖 **Visão Computacional & IA**: Google Gemini para leitura de pranchas arquitetônicas, extração de ambientes, cotas e acabamentos.
 - 🧮 **Motor Determinístico**: Cálculo auditável de consumo de pisos, argamassa e rejunte com memória de cálculo completa.
 - 🔍 **Agente Auditor**: Validação cruzada e schemas Zod para detectar inconsistências antes da exibição ao usuário.
 - **Stack:** Next.js 16 · React 19 · TypeScript · Gemini AI · Supabase · Zod · Vitest · Playwright  
-- **Links:** [Repositório](https://github.com/Ooliveiradev/QuantIA-MVP)
+
 
 ### 🍎 [NutriLife](https://github.com/Ooliveiradev/NutriLife)
 Plataforma web de saúde e bem-estar com ferramentas práticas de nutrição e acompanhamento corporal.
